@@ -10,7 +10,7 @@ Everything below works on a fresh Jira Cloud site with no robot, no sensors and 
 
 ## 1. Install (1 minute)
 
-1. Open the installation link from the Devpost submission.
+1. Install from the Atlassian Marketplace listing. Codegeist judges: use the installation link in the Devpost submission instead.
 2. Choose your site, select **Jira**, and approve the permissions:
    - `read:jira-work`, `write:jira-work`: create and update hotspot work items and comments.
    - `storage:app`: store close-call events and hotspots in Forge SQL.
