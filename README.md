@@ -4,6 +4,7 @@ Robots and forklifts already see the close calls nobody reports. **Near-Miss Rad
 
 - [Setup guide](SETUP.md)
 - [Machine event format](EVENT_SCHEMA.md)
+- [Open skill for MCP clients](SKILL.md): how agents should use the Near-Miss Radar tools on the Atlassian MCP server
 - [Privacy policy](PRIVACY.md)
 - [Support](SUPPORT.md): questions and bug reports go to [Issues](https://github.com/lee2017-bit/near-miss-radar-docs/issues)
 
